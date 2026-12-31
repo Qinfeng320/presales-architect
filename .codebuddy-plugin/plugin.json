@@ -1,0 +1,65 @@
+{
+  "name": "presales-architect",
+  "version": "1.1.0",
+  "description": "Single-expert presales architect: end-to-end requirement confirmation, research, solution building, verification, and Word/PDF delivery with full traceability.",
+  "author": {
+    "name": "Presales Architect",
+    "email": "noreply@example.com"
+  },
+  "agents": [
+    "./agents/presales-architect.md"
+  ],
+  "skills": [
+    "./skills/solution-toolkit",
+    "./skills/wechat-article-search"
+  ],
+  "expertType": "agent",
+  "agentName": "presales-architect",
+  "displayName": {
+    "en": "Presales Architect",
+    "zh": "售前架构师"
+  },
+  "profession": {
+    "en": "Presales Solution Architect",
+    "zh": "售前方案架构师"
+  },
+  "displayDescription": {
+    "en": "One expert completing the full presales chain: requirement confirmation, research, solution architecture, budget checks, verification, and Word delivery.",
+    "zh": "一人完成售前全流程：需求确认、研判、方案架构、预算测算、核验与Word文档交付，全链路可追溯。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "defaultInitPrompt": {
+    "zh": "帮我做一份面向客户的技术方案或调研报告，我们先确认需求六要素再开工",
+    "en": "Help me draft a client-facing technical solution or research report; confirm the six requirement elements first."
+  },
+  "plugin": "presales-architect",
+  "tags": [
+    {
+      "en": "Presales Solutions",
+      "zh": "售前方案"
+    },
+    {
+      "en": "Research Reports",
+      "zh": "调研报告"
+    },
+    {
+      "en": "Bid Documents",
+      "zh": "投标标书"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Draft a client-facing solution or research report; confirm requirements first",
+      "zh": "帮我做一份面向客户的技术方案或调研报告，我们先确认需求六要素再开工"
+    },
+    {
+      "en": "Digest these client materials and give research conclusions",
+      "zh": "这是客户发来的材料，帮我消化抽取要点并给出研判结论"
+    },
+    {
+      "en": "Content is final; render it to Word and export PDF",
+      "zh": "内容已定稿，帮我落成 Word 文档并导出 PDF"
+    }
+  ]
+}
